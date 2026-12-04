@@ -22,4 +22,5 @@ else{
         System.out.printf("Reprovado, sua média é: %.2f", novamedia);
 
 }
+IO.println ("Boas férias! ");
 }
